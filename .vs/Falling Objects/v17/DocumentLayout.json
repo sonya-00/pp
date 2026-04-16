@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\312\\My project\\Falling Objects\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{92EA5D79-0B9D-71F8-4139-3ED02EB9268F}|Assembly-CSharp.csproj|c:\\users\\312\\my project\\falling objects\\assets\\scripts\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92EA5D79-0B9D-71F8-4139-3ED02EB9268F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92EA5D79-0B9D-71F8-4139-3ED02EB9268F}|Assembly-CSharp.csproj|C:\\Users\\312\\My project\\Falling Objects\\assets\\scripts\\gamecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92EA5D79-0B9D-71F8-4139-3ED02EB9268F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gamecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92EA5D79-0B9D-71F8-4139-3ED02EB9268F}|Assembly-CSharp.csproj|C:\\Users\\312\\My project\\Falling Objects\\assets\\scripts\\fallingobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92EA5D79-0B9D-71F8-4139-3ED02EB9268F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\fallingobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92EA5D79-0B9D-71F8-4139-3ED02EB9268F}|Assembly-CSharp.csproj|C:\\Users\\312\\My project\\Falling Objects\\assets\\scripts\\fallingobstaclecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92EA5D79-0B9D-71F8-4139-3ED02EB9268F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\fallingobstaclecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GameController.cs",
+              "DocumentMoniker": "C:\\Users\\312\\My project\\Falling Objects\\Assets\\Scripts\\GameController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\GameController.cs",
+              "ToolTip": "C:\\Users\\312\\My project\\Falling Objects\\Assets\\Scripts\\GameController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\GameController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T11:40:12.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FallingObject.cs",
+              "DocumentMoniker": "C:\\Users\\312\\My project\\Falling Objects\\Assets\\Scripts\\FallingObject.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\FallingObject.cs",
+              "ToolTip": "C:\\Users\\312\\My project\\Falling Objects\\Assets\\Scripts\\FallingObject.cs",
+              "RelativeToolTip": "Assets\\Scripts\\FallingObject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T11:09:27.506Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FallingObstacleController.cs",
+              "DocumentMoniker": "C:\\Users\\312\\My project\\Falling Objects\\Assets\\Scripts\\FallingObstacleController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\FallingObstacleController.cs",
+              "ToolTip": "C:\\Users\\312\\My project\\Falling Objects\\Assets\\Scripts\\FallingObstacleController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\FallingObstacleController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T11:00:22.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PlayerController.cs",
+              "DocumentMoniker": "C:\\Users\\312\\My project\\Falling Objects\\Assets\\Scripts\\PlayerController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerController.cs",
+              "ToolTip": "C:\\Users\\312\\My project\\Falling Objects\\Assets\\Scripts\\PlayerController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABMAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T10:32:08.824Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
